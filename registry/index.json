@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-03-09T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "skills": [
     {
       "name": "pdf",
@@ -236,7 +236,7 @@
     {
       "name": "file-organizer",
       "source": "composio",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/file-organizer",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer",
       "description": "Organize files by type, date, or custom rules",
       "category": "productivity",
       "tags": ["files", "organize", "cleanup", "automation"],
@@ -247,7 +247,7 @@
     {
       "name": "content-research-writer",
       "source": "composio",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/content-research-writer",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer",
       "description": "Research topics and write content",
       "category": "productivity",
       "tags": ["research", "writing", "content", "blog"],
@@ -258,7 +258,7 @@
     {
       "name": "lead-research-assistant",
       "source": "composio",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/lead-research-assistant",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant",
       "description": "Research and qualify sales leads",
       "category": "business",
       "tags": ["sales", "leads", "research", "crm"],
@@ -269,7 +269,7 @@
     {
       "name": "invoice-organizer",
       "source": "composio",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/invoice-organizer",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/invoice-organizer",
       "description": "Organize and manage invoices",
       "category": "business",
       "tags": ["invoice", "finance", "organize", "accounting"],
@@ -280,7 +280,7 @@
     {
       "name": "changelog-generator",
       "source": "composio",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/changelog-generator",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/changelog-generator",
       "description": "Generate changelogs from git history",
       "category": "development",
       "tags": ["changelog", "git", "release", "docs"],
@@ -291,7 +291,7 @@
     {
       "name": "tailored-resume-generator",
       "source": "composio",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/tailored-resume-generator",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/tailored-resume-generator",
       "description": "Generate tailored resumes for job applications",
       "category": "productivity",
       "tags": ["resume", "cv", "job", "career"],
@@ -302,7 +302,7 @@
     {
       "name": "meeting-insights-analyzer",
       "source": "composio",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/meeting-insights-analyzer",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/meeting-insights-analyzer",
       "description": "Analyze meeting transcripts and extract insights",
       "category": "productivity",
       "tags": ["meeting", "transcript", "insights", "analysis"],
@@ -313,7 +313,7 @@
     {
       "name": "video-downloader",
       "source": "composio",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/video-downloader",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/video-downloader",
       "description": "Download videos from various platforms",
       "category": "media",
       "tags": ["video", "download", "media", "youtube"],
@@ -324,7 +324,7 @@
     {
       "name": "image-enhancer",
       "source": "composio",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/image-enhancer",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/image-enhancer",
       "description": "Enhance and process images",
       "category": "media",
       "tags": ["image", "enhance", "photo", "processing"],
