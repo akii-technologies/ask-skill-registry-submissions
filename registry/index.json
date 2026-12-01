@@ -331,6 +331,36 @@
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ComposioHQ/awesome-claude-skills/image-enhancer"
+    },
+    {
+      "name": "govisit-search-places",
+      "source": "inhotel-io",
+      "url": "https://github.com/inhotel-io/govisit-toolkit/tree/main/skills/govisit-search-places",
+      "description": "Find GoVisit places by name or by what the traveler wants to do. Use it to identify a specific place or build a shortlist within the requested geography. Returns matching places with profile links, the search scope, and any coverage limits.",
+      "category": "business",
+      "tags": [
+        "travel",
+        "search",
+        "places"
+      ],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install inhotel-io/govisit-toolkit/skills/govisit-search-places"
+    },
+    {
+      "name": "govisit-search-destinations",
+      "source": "inhotel-io",
+      "url": "https://github.com/inhotel-io/govisit-toolkit/tree/main/skills/govisit-search-destinations",
+      "description": "Find GoVisit destinations by name or travel intent. Use it to identify the right geographic area before exploring its places, activities, or collections. Returns matching destinations with stable codes, canonical links, and the scope searched.",
+      "category": "business",
+      "tags": [
+        "travel",
+        "search",
+        "destinations"
+      ],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install inhotel-io/govisit-toolkit/skills/govisit-search-destinations"
     }
   ]
 }
