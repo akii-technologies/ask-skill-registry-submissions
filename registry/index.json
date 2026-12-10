@@ -361,6 +361,21 @@
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install inhotel-io/govisit-toolkit/skills/govisit-search-destinations"
+    },
+    {
+      "name": "llms-txt",
+      "source": "akii-technologies-ltd",
+      "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/llms-txt",
+      "description": "Generate or audit llms.txt and optional llms-full.txt site summaries from a sitemap or repository, skipping blocked or noindex pages.",
+      "category": "development",
+      "tags": [
+        "llms-txt",
+        "seo",
+        "documentation"
+      ],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install akii-technologies-ltd/akii-seo-ai-search-optimizer/skills/llms-txt"
     }
   ]
 }
